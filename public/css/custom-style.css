@@ -1,0 +1,8 @@
+@media print {
+    .only-print {
+        display: black;
+    }
+    .hide-in-print-screen {
+        display: none;
+    }
+}
